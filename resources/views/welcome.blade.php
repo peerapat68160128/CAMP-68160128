@@ -3,6 +3,7 @@
 <head>
 
     <title>Workshop #HTML-FORM</title>
+    <link rel="stylesheet" href="../../public/asset/mystyle.css"/>
 </head>
 <body>
     <h1>Workshop #HTML-FORM</h1>
@@ -91,3 +92,4 @@
 
 </body>
 </html>
+
