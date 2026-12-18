@@ -1,23 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Workshop #HTML-FORM</title>
 </head>
 <body>
-    we edit on github.com
-    <h1>My Profile</h1>
-    <p>Name : Peerapat Suayngam</p>
+    <h1>Workshop #HTML-FORM</h1>
+    <table>
+        <tr>
+            <td>ชื่อ &nbsp;</td>
+            <td><input></td>
+        </tr>
+        <tr>
+            <td>สกุล &nbsp;</td>
+            <td><input></td>
+        </tr>
+        <tr>
+            <td>วัน/เดือน/ปีเกิด &nbsp;</td>
+            <td>
+                <input type="date">
+            </td>
+        </tr>
+        <tr>
+            <td>อายุ &nbsp;</td>
+            <td><input></td>
+        </tr>
+        <tr>
+            <td>เพศ &nbsp;</td>
+            <td>
+                <input type="radio" id="radio-male" name="gender" value="male">
+                <label for="radio-male">ชาย</label>
+                <input type="radio" id="radio-female" name="gender" value="female">
+                <label for="radio-female">หญิง</label>
+            </td>
+        </tr>
+        <tr>
+            <td>รูป&nbsp;</td>
+            <td><input type="file"></td>
+        </tr>
+        <tr>
+            <td>ที่อยู่ &nbsp;</td>
+            <td>
+                <textarea row="5"></textarea></td>
+        </tr>
+        <tr>
+            <td>สีที่ชอบ &nbsp;</td>
+            <td>
+                <select>
+                    <option value="red">แดง</option>
+                    <option value="green">เขียว</option>
+                    <option value="blue">น้ำเงิน</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>แนวเพลงที่ชอบ &nbsp;</td>
+            <td>
+                <input type="radio" id="checkbox-rock" name="music" value="rock">
+                <label for="checkbox-rock">เพื่อชีวิต</label>
+                <input type="radio" id="checkbox-pop" name="music" value="pop">
+                <label for="checkbox-pop">ลูกทุ่ง</label>
+                <input type="radio" id="checkbox-jazz" name="music" value="jazz">
+                <label for="checkbox-jazz">อื่นๆ</label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+        </tr>
 
-    <p>My hobby</p>
-    <ul>
-        <li>play game</li>
-        <li>sleep</li>
-    <p>My-skill</p>
-    <ul>
-        <li>HTML</li>
-        <li>JAVA</li>
-    </ul>
+        <tr>
+            <td>
+                <form>
+                    <input type="checkbox" value="บันทึก" name = "ยินยอมให้เก็บข้อมูล">
+                    <label for="checkbox-consent">ยินยอมให้เก็บข้อมูล</label>
+                </form>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td><input type="reset" value="reset"></td>
+            <td><input type="submit" value="submit"></td>
+        </tr>
+    </table>
+
 </body>
 </html>
