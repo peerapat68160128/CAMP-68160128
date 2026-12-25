@@ -1,15 +1,110 @@
-@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
-body
-{
-    font-family: 'Sarabun', sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap');
+html {
+    min-height: 100%;
+    background: #a5def0 url('christmas.png') center bottom / cover no-repeat fixed;
 }
-h1
-{
-    color: green;
+
+body {
+    display: block;
+    width: min(640px, 100% - 24px);
+    min-height: 0;
+    margin: 32px auto;
+    padding: 28px;
+    border: 12px solid transparent;
+    background:
+        linear-gradient(#fffdf8, #fffdf8) padding-box,
+        repeating-linear-gradient(45deg, #c62828 0 14px, #fff 14px 28px) border-box;
 }
-h1:hover {
-    color: red !important;
+
+/* รูป Merry Christmas ที่หัวกรอบ */
+body::before {
+    content: "";
+    display: block;
+    aspect-ratio: 555 / 260;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: url('christmas.png') center / cover;
 }
-.col{
-    font-weight: bold;
+
+/* ปิดกรอบเก่า ไม่ให้ซ้อนกัน */
+.card {
+    max-width: none;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
 }
+.card::before { content: none; }
+
+/* กรอบรอบแต่ละช่อง */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+}
+td { padding: 6px 10px; border: 0 solid #1d7a4f; }
+
+tr:has(input:not([type=checkbox], [type=submit], [type=reset]), select, textarea) td {
+    border-width: 2px 0;
+}
+tr:has(input:not([type=checkbox], [type=submit], [type=reset]), select, textarea) td:first-child {
+    border-left-width: 2px;
+    border-radius: 10px 0 0 10px;
+}
+tr:has(input:not([type=checkbox], [type=submit], [type=reset]), select, textarea) td:last-child {
+    border-right-width: 2px;
+    border-radius: 0 10px 10px 0;
+}
+/* เอาช่องว่างด้านบนออก */
+body::before { display: none; }
+
+body { font-family: 'Sarabun', sans-serif; }
+h1 { margin: 0 0 16px; text-align: center; color: green; }
+h1:hover { color: red; }
+
+input:not([type=radio], [type=checkbox], [type=submit], [type=reset]),
+select, textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px 12px;
+    font: inherit;
+    border: 1px solid #b9cdc2;
+    border-radius: 8px;
+}
+
+input[type=submit], input[type=reset] {
+    margin-top: 12px;
+    padding: 8px 28px;
+    font: inherit;
+    border: 2px solid #1d7a4f;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+}
+input[type=submit] { background: #c62828; border-color: #c62828; color: #fff; }
+/* กันช่องล้นออกนอกกรอบ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body > *, form {
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+}
+
+table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+}
+
+td:first-child { width: 34%; }
+
+td { overflow-wrap: anywhere; }
+
+input:not([type=radio], [type=checkbox], [type=submit], [type=reset]),
+select, textarea {
+    max-width: 100%;
+    min-width: 0;
+}
+
+textarea { resize: vertical; }

@@ -1,12 +1,20 @@
 <!DOCTYPE html>
 <html>
+
 <head>
 
     <title>Workshop #HTML-FORM</title>
-    <link rel="stylesheet" href="../../public/asset/mystyle.css"/>
+    <link rel="stylesheet" href="{{ asset('asset/mystyle.css') }}?v={{ time() }}">
 </head>
+
 <body>
-    <h1>Workshop #HTML-FORM</h1>
+    <div class="card">
+        <h1>Workshop #HTML-FORM</h1>
+
+        <table>
+            <!-- แถวเดิมทั้งหมด ไม่ต้องแก้ -->
+        </table>
+    </div>
     <table>
         <tr>
             <td>ชื่อ &nbsp;</td>
@@ -42,7 +50,8 @@
         <tr>
             <td>ที่อยู่ &nbsp;</td>
             <td>
-                <textarea row="5"></textarea></td>
+                <textarea row="5"></textarea>
+            </td>
         </tr>
         <tr>
             <td>สีที่ชอบ &nbsp;</td>
@@ -91,5 +100,5 @@
     </table>
 
 </body>
-</html>
 
+</html>
