@@ -11,7 +11,11 @@
     <p>Name : Peerapat Suayngam</p>
 
     <p>My hobby</p>
+<<<<<<< HEAD
     <ul>    
+=======
+    <ul>
+>>>>>>> 6174f4393494be20e90b06134e911d3dbeb1c84d
         <li>play game</li>
         <li>sleep</li>
     <p>My-skill</p>
